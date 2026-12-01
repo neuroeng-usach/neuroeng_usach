@@ -1,58 +1,55 @@
 +++
-title = "La Ingeniería Biomédica en Chile: Innovación, Investigación y la Necesidad de una Comunidad"
+title = "Biomedical Engineering in Chile: Innovation, Research, and the Need for a Community"
 date = 2026-07-04T12:00:00-04:00
 draft = false
 
-# Tags and categories
-tags = ["Ingeniería Biomédica", "Neuroingeniería", "Chile", "Investigación", "Usach", "Comunidad"]
-categories = ["Divulgación"]
+tags = ["Biomedical Engineering", "Neuroengineering", "Chile", "Research", "Usach", "Community"]
+categories = ["Outreach"]
 projects = []
 
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder. 
-  caption = "Modelado abstracto de neurotecnologías e ingeniería biomédica."
+  caption = "Abstract modeling of neurotechnologies and biomedical engineering."
   focal_point = "Smart"
 +++
 
-Desde marcapasos a implantes cocleares. De la estimulación eléctrica profunda del cerebro a las bombas de insulina. Son solo unos pocos ejemplos de dispositivos médicos diseñados por ingenieros e ingenieras biomédicos.
+From pacemakers to cochlear implants. From deep brain stimulation to insulin pumps. These are only a few examples of medical devices designed by biomedical engineers.
 
-La **Ingeniería Biomédica (IB)** lleva varias décadas en el mundo desarrollado apuntalando el desarrollo tecnológico y las soluciones en el ámbito de la salud. En Chile, en los últimos años la disciplina ha tomado cada vez más impulso. Se lo debemos en gran parte a las iniciativas pioneras de la [Universidad de Valparaíso](https://ingenieriabiomedica.uv.cl/) y la [Universidad de Concepción](https://biomedica.udec.cl/) que se atrevieron a impartir la carrera de *Ingeniería Civil Biomédica* a inicios de los 2000. 
+**Biomedical Engineering (BME)** has spent decades driving technological solutions for healthcare across the developed world. In Chile, the discipline has gained steady momentum in recent years—largely thanks to pioneering initiatives by [Universidad de Valparaíso](https://ingenieriabiomedica.uv.cl/) and [Universidad de Concepción](https://biomedica.udec.cl/), which launched *Ingeniería Civil Biomédica* programs in the early 2000s.
 
-Hoy en día, la oferta académica se ha expandido significativamente. Instituciones como la [Universidad de Santiago de Chile (Usach)](https://ingenieriabiomedica.usach.cl/), la [Universidad Tecnológica Metropolitana (UTEM)](https://conocetucarrera.utem.cl/ingenieria-civil-biomedica/), la [Universidad del Desarrollo (UDD)](https://ingenieria.udd.cl/carrera/ingenieria-civil-en-biomedicina/), la [Universidad Finis Terrae (UFT)](https://finisterrae.cl/carreras/ingenieria-civil-biomedica/) y la [Pontificia Universidad Católica de Chile (PUC)](https://iibm.uc.cl/) también ofrecen programas de pregrado en esta disciplina. ¡En Usach ya tenemos a nuestros/as primeros/as titulados/as!
-
----
-
-### Investigación de Punta en el País
-
-La investigación en Ingeniería Biomédica en Chile es sumamente diversa y de frontera. Algunos ejemplos destacados de investigadores que lideran esta labor en distintas regiones son:
-
-*   **[Pamela Guevara](http://www.pamelaguevara.cl/) (UdeC):** Trabaja en conectividad cerebral y modelamiento de la sustancia blanca mediante resonancia magnética de difusión.
-*   **[Pablo Aqueveque](http://biomedica.udec.cl/pablo-aqueveque/) (UdeC):** Especialista en bioelectrónica y sistemas de estimulación eléctrica funcional (FES).
-*   **[Matías Zañartu](https://ac3e.cl/investigadores/matias-zanartu/) (UTFSM):** Lidera investigación en modelamiento biomecánico y procesamiento digital de la voz humana.
-*   **[Claudia Prieto](https://i-health.cl/) (PUC):** Trabaja en reconstrucción de imágenes de resonancia magnética aceleradas con inteligencia artificial.
-*   **[Wael El-Deredy](http://www.braindynamicslab.org/wael-el-deredy/) (UV):** Se enfoca en electroencefalografía (EEG) y el estudio de redes cerebrales dinámicas.
-
-*Nota: Estos son solo algunos ejemplos del tremendo talento nacional, ¡dejando a muchos otros investigadores excelentes fuera de esta lista corta!*
+Today, academic offerings have expanded considerably. Institutions such as [Universidad de Santiago de Chile (Usach)](https://ingenieriabiomedica.usach.cl/), [Universidad Tecnológica Metropolitana (UTEM)](https://conocetucarrera.utem.cl/ingenieria-civil-biomedica/), [Universidad del Desarrollo (UDD)](https://ingenieria.udd.cl/carrera/ingenieria-civil-en-biomedicina/), [Universidad Finis Terrae (UFT)](https://finisterrae.cl/carreras/ingenieria-civil-biomedica/), and [Pontificia Universidad Católica de Chile (PUC)](https://iibm.uc.cl/) also offer undergraduate programs in this discipline. At Usach, we already have our first graduates!
 
 ---
 
-### Contribución de la Ingeniería Biomédica en la Usach
+### Cutting-Edge Research in Chile
 
-En la Universidad de Santiago de Chile, el grupo de Ingeniería Biomédica (del cual forma parte nuestro grupo [NeuroEng@Usach]({{< relref "/" >}})) también está contribuyendo activamente en diversas áreas clave de la disciplina:
+Biomedical engineering research across Chile is remarkably diverse and frontier-driven. Highlighted researchers leading work across different regions include:
 
-1.  **[Búsqueda de biomarcadores fisiológicos y biomecánicos en envejecimiento cognitivo]({{< relref "/tour/biomarkers" >}}):** Analizando señales de electrofisiología de la retina (ERG) para la detección temprana de enfermedades neurodegenerativas como el Alzheimer.
-2.  **[Terapias de neuroestimulación mediante modelado computacional]({{< relref "/tour/neuromodulation" >}}):** Entendiendo la respuesta de las fibras nerviosas a la estimulación eléctrica en colaboración con profesores como [Rodrigo Osorio]({{< relref "/authors/rodrigoosorio" >}}) y [Leo Medina]({{< relref "/authors/leomedina" >}}).
-3.  **[Neuromodulación cerebral guiada con imágenes]({{< relref "/publication/Teragiwa2025_arxiv" >}}):** Usando imágenes de resonancia magnética funcional (fMRI) y modelos de campo eléctrico para dirigir la estimulación magnética transcranial (TMS) de manera personalizada, con la contribución de investigadores como [Cristian Morales]({{< relref "/authors/cristianmorales" >}}).
-4.  **Análisis de espectroscopía para enfermedades hepáticas.**
-5.  **Estudio de la estabilidad mecánica de huesos.**
-6.  **Innovación en bioinformática para el análisis de datos biológicos.**
+* **[Pamela Guevara](http://www.pamelaguevara.cl/) (UdeC):** Brain connectivity and white-matter modeling via diffusion MRI.
+* **[Pablo Aqueveque](http://biomedica.udec.cl/pablo-aqueveque/) (UdeC):** Bioelectronics and functional electrical stimulation (FES) systems.
+* **[Matías Zañartu](https://ac3e.cl/investigadores/matias-zanartu/) (UTFSM):** Biomechanical modeling and digital processing of human voice.
+* **[Claudia Prieto](https://i-health.cl/) (PUC):** AI-accelerated magnetic resonance imaging reconstruction.
+* **[Wael El-Deredy](http://www.braindynamicslab.org/wael-el-deredy/) (UV):** Electroencephalography (EEG) and dynamic brain networks.
+
+*Note: These are just a few examples of great national talent, leaving many other outstanding researchers off this short list!*
 
 ---
 
-### Hacia una Comunidad de Ingeniería Biomédica en Chile
+### Biomedical Engineering Contributions at Usach
 
-Actualmente, somos varios grupos de investigación y formación profesional contribuyendo en paralelo al desarrollo de la Ingeniería Biomédica en Chile. Creemos firmemente que es el momento de construir y consolidar un **espacio propio donde converger como comunidad** a nivel nacional, fomentando la colaboración interdisciplinaria y potenciando el impacto de nuestras soluciones en la salud pública.
+At Universidad de Santiago de Chile, the Biomedical Engineering group (including our [NeuroEng@Usach]({{< relref "/" >}}) lab) is actively contributing across several key areas:
 
-**¿Trabajas en Ingeniería Biomédica en Chile o conoces a alguien en este campo que deberíamos destacar?**
+1. **[Search for physiological and biomechanical biomarkers in cognitive aging]({{< relref "/tour/biomarkers" >}}):** Analyzing retinal electrophysiology (ERG) signals for early detection of neurodegenerative diseases such as Alzheimer's.
+2. **[Neurostimulation therapies through computational modeling]({{< relref "/tour/neuromodulation" >}}):** Understanding nerve fiber responses to electrical stimulation in collaboration with faculty including [Rodrigo Osorio]({{< relref "/authors/rodrigoosorio" >}}) and [Leo Medina]({{< relref "/authors/leomedina" >}}).
+3. **[Image-guided brain neuromodulation]({{< relref "/publication/Teragiwa2025_arxiv" >}}):** Using functional MRI (fMRI) and electric field models to personalize transcranial magnetic stimulation (TMS), with contributions from [Cristian Morales]({{< relref "/authors/cristianmorales" >}}).
+4. **Spectroscopy analysis for liver diseases.**
+5. **Mechanical stability studies of bone.**
+6. **Bioinformatics innovation for biological data analysis.**
 
-¡Conversemos! Te invitamos a ponerte en contacto con nosotros para seguir tendiendo puentes en nuestra disciplina.
+---
+
+### Toward a Biomedical Engineering Community in Chile
+
+Today, multiple research and training groups are advancing Biomedical Engineering across Chile in parallel. We firmly believe it is time to build and consolidate a **shared national community space**, fostering interdisciplinary collaboration and amplifying the impact of our solutions on public health.
+
+**Do you work in Biomedical Engineering in Chile or know someone in the field we should highlight?**
+
+Let's connect! We invite you to reach out so we can keep building bridges across our discipline.

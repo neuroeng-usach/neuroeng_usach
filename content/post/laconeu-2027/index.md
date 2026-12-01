@@ -1,12 +1,11 @@
 +++
-title = "Participación en VII LACONEU 2027 en Valparaíso"
+title = "Participation in VII LACONEU 2027 in Valparaíso"
 date = 2026-11-30T21:54:00-03:00
 draft = false
 authors = ["leomedina"]
 
-# Tags and categories
-tags = ["LACONEU", "Neurociencia Computacional", "Modelos Neuronales", "Neuroingeniería", "Valparaíso", "Eventos"]
-categories = ["Noticias", "Eventos"]
+tags = ["LACONEU", "Computational Neuroscience", "Neural Models", "Neuroengineering", "Valparaíso", "Events"]
+categories = ["News", "Events"]
 projects = []
 
 [image]
@@ -15,41 +14,41 @@ projects = []
   preview_only = false
 +++
 
-Entre el **11 y el 29 de enero de 2027** se llevará a cabo en **Valparaíso, Chile**, la séptima edición de la **Latin-American Summer School in Computational Neuroscience ([LACONEU 2027](https://laconeu.cl))**, una de las escuelas internacionales de verano más importantes de Latinoamérica en neurociencia computacional.
+From **January 11 to 29, 2027**, the seventh edition of the **Latin-American Summer School in Computational Neuroscience ([LACONEU 2027](https://laconeu.cl))** will take place in **Valparaíso, Chile**—one of Latin America's premier international summer schools in computational neuroscience.
 
-En esta edición participaré como **expositor invitado** durante la primera semana de la escuela, dictando dos sesiones el **viernes 15 de enero de 2027**.
+In this edition, I will participate as an **invited speaker** during the first week of the school, delivering two course lectures on **Friday, January 15, 2027**.
 
-## Mi participación — Viernes 15 de enero de 2027
+## My Participation — Friday, January 15, 2027
 
-La primera semana de LACONEU 2027 está dedicada a **modelos neuronales y dinámica de redes** (*Neural Models and Network Dynamics*), abordando desde la excitabilidad de neuronas individuales hasta el comportamiento colectivo de redes de gran escala y su simulación computacional.
+Week 1 of LACONEU 2027 focuses on **Neural Models and Network Dynamics**, spanning single-neuron excitability to collective dynamics in large-scale brain networks and computational simulation.
 
-El **viernes 15 de enero** estaré a cargo del bloque de charlas del curso titulado **"Analysis of Neural Dynamics"**, en los siguientes horarios *(programa preliminar publicado en [laconeu.cl](https://laconeu.cl/program-5/))*:
+On **Friday, January 15**, I will teach the course block **"Analysis of Neural Dynamics"** at the following times *(preliminary schedule published at [laconeu.cl](https://laconeu.cl/program-5/))*:
 
-| Horario | Tipo | Título / Actividad |
+| Time | Type | Title / Session |
 |---|---|---|
-| **09:15 – 10:15 hrs** | Course Talk | *Analysis of Neural Dynamics* — Dr. Leonel Medina (Sesión 1) |
-| **10:45 – 11:45 hrs** | Course Talk | *Analysis of Neural Dynamics* — Dr. Leonel Medina (Sesión 2) |
+| **09:15 – 10:15** | Course Talk | *Analysis of Neural Dynamics* — Dr. Leonel Medina (Session 1) |
+| **10:45 – 11:45** | Course Talk | *Analysis of Neural Dynamics* — Dr. Leonel Medina (Session 2) |
 
-Además, durante esa misma semana participarán como expositores Patricio Orio (*From neural excitability to network dynamics*, UV), Carlos Coronel (*Whole-brain modelling and applications*, U. de Chile), Johanna Senk (*NEST and the EBRAINS ecosystem*, University of Sussex) y Cecilia Jarne (*RNN principles and dynamics*, UNQ).
+Week 1 also features invited talks by Patricio Orio (*From neural excitability to network dynamics*, UV), Carlos Coronel (*Whole-brain modelling and applications*, U. de Chile), Johanna Senk (*NEST and the EBRAINS ecosystem*, University of Sussex), and Cecilia Jarne (*RNN principles and dynamics*, UNQ).
 
-## Sobre LACONEU 2027
+## About LACONEU 2027
 
-Organizada en conjunto con el Centro Interdisciplinario de Neurociencia de la Universidad de Valparaíso (CINV) y realizada en el **CIAE y la Facultad de Ingeniería de la Universidad de Valparaíso**, la escuela reúne durante tres semanas a estudiantes de posgrado, investigadores y docentes de América Latina, Norteamérica y Europa.
+Organized jointly with the Interdisciplinary Center for Neuroscience at Universidad de Valparaíso (CINV) and hosted at **CIAE and the Faculty of Engineering at Universidad de Valparaíso**, the three-week school brings together graduate students, researchers, and faculty from Latin America, North America, and Europe.
 
-El programa académico se estructura en tres módulos semanales que combinan clases magistrales, talleres prácticos (*hands-on*) y proyectos de investigación:
+The academic program is structured across three weekly modules combining lectures, hands-on tutorials, and student research projects:
 
-1. **Semana 1 (11–15 de enero) — Modelos Neuronales y Dinámica de Redes** (*Neural Models and Network Dynamics*): excitabilidad neuronal, modelamiento a escala cerebral, redes neuronales recurrentes, análisis de dinámica neural y plataformas de simulación como NEST y EBRAINS.
-2. **Semana 2 (18–22 de enero) — Resonancia Magnética de Difusión y Tractografía** (*Diffusion MRI Tractography*): adquisición, modelamiento, reconstrucción de fibras, conectómica y validación clínica.
-3. **Semana 3 (25–29 de enero) — Redes Cerebrales, Inteligencia Artificial y Ética**: dinámica multiescala, aprendizaje automático aplicado a datos neurales e implicancias éticas de la neurotecnología e IA responsable.
+1. **Week 1 (Jan 11–15) — Neural Models and Network Dynamics**: neural excitability, whole-brain modeling, recurrent neural networks, analysis of neural dynamics, and simulation platforms such as NEST and EBRAINS.
+2. **Week 2 (Jan 18–22) — Diffusion MRI Tractography**: image acquisition, modeling, fiber reconstruction, connectomics, and clinical validation.
+3. **Week 3 (Jan 25–29) — Brain Networks, AI & Ethics**: multiscale dynamics, machine learning for neural data, and ethical dimensions of neurotechnology and responsible AI.
 
-## Detalles del evento
+## Event Details
 
 | | |
 |---|---|
-| **Evento** | VII Latin-American Summer School in Computational Neuroscience (LACONEU 2027) |
-| **Fechas de la escuela** | 11 al 29 de enero de 2027 |
-| **Charlas del grupo** | Viernes 15 de enero de 2027 — 09:15–10:15 y 10:45–11:45 hrs |
-| **Lugar** | CIAE y Facultad de Ingeniería, Universidad de Valparaíso, Valparaíso, Chile |
-| **Sitio oficial** | [laconeu.cl](https://laconeu.cl) |
+| **Event** | VII Latin-American Summer School in Computational Neuroscience (LACONEU 2027) |
+| **School dates** | January 11–29, 2027 |
+| **Group lectures** | Friday, January 15, 2027 — 09:15–10:15 & 10:45–11:45 |
+| **Venue** | CIAE & Faculty of Engineering, Universidad de Valparaíso, Valparaíso, Chile |
+| **Official website** | [laconeu.cl](https://laconeu.cl) |
 
-🔗 Puedes revisar el programa completo y más detalles en el sitio oficial de la escuela: [https://laconeu.cl](https://laconeu.cl)
+🔗 Check the full program and updates on the official school website: [https://laconeu.cl](https://laconeu.cl)

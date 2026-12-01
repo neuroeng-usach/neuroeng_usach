@@ -1,47 +1,37 @@
 ---
-title: "Trabajo de complejidad para identificación de Alzheimer destacado en CNN-Chile, Chilevisión y otros"
+title: "Complexity-Based Alzheimer's Detection Research Featured in CNN-Chile, Chilevisión, and National Media"
 date: 2022-05-30
 draft: false
 
-# Tags and categories
-# For example, use `tags = []` for no tags, or the form `tags = ["A Tag", "Another Tag"]` for one or more tags.
 tags: ["Alzheimer's disease", "Complexity", "Entropy", "CNN-Chile", "Chilevisión", "El Desconcierto", "Entreprenerd", "TXSPlus"]
 categories: []
 projects: []
-authors: 
+authors:
   - leomedina
   - maxchacon
   - cristobalrojas
   - joacoaraya
   - sebastiangaray
-  
 
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder. 
-  # Caption (optional)
 image:
   caption: "CNN"
-
-  # Focal point (optional)
-  # Options: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight
   focal_point: "Smart"
-
-
 ---
-Nuestro trabajo de aplicación de herramientas de entropía y complejidad para la detección de la enfermedad de Alzheimer fue destacado en varios medios nacionales. En nuestra investigación, registramos la actividad eléctrica de la retina de ratones sanos y ratones transgénicos que expresan los síntomas de la enfermedad de Alzheimer. Observamos que, al aplicar ciertos estímulos luminosos, la respuesta de la retina de los animales enfermos era menos compleja que aquella de los sanos. En este caso, la complejidad la estimamos usando medidas del desorden de la actividad eléctrica de la retina. Estos resultados sugieren que en el futuro se podría realizar un diagnóstico precoz de la enfermedad de Alzheimer mediante un exámen del globo ocular.
 
-[CNN-Chile.](https://www.futuro360.com/ciencia-en-ti/test-detectar-alzheimer_20220530/)
+Our work applying entropy and complexity tools for the detection of Alzheimer's disease was featured across several national media outlets. In our study, we recorded electrical activity from the retinas of healthy mice and transgenic mice exhibiting Alzheimer's-like pathology. We observed that under specific visual stimuli, retinal responses from diseased animals were less complex than those from healthy animals, as estimated using disorder/complexity measures of retinal electrical activity. These results suggest that early diagnosis of Alzheimer's disease could eventually be supported through a non-invasive eye examination.
 
-[Chilevisión Noticias.](https://www.chvnoticias.cl/chv-futuro/alzheimer-diagnostico-cientificos-chilenos_20220601/)
+[CNN-Chile](https://www.futuro360.com/ciencia-en-ti/test-detectar-alzheimer_20220530/)
 
-[El Desconcierto.](https://www.eldesconcierto.cl/tendencias/2022/05/31/estudio-plantea-potencial-diagnostico-del-alzheimer-a-traves-de-los-ojos.html)
+[Chilevisión Noticias](https://www.chvnoticias.cl/chv-futuro/alzheimer-diagnostico-cientificos-chilenos_20220601/)
 
-[Entreprenerd.](https://www.entreprenerd.cl/alzheimer-la-prometedora-investigacion-de-chilenos-para-dar-con-un-metodo-de-deteccion-no-invasivo-gracias-a-la-retina/)
+[El Desconcierto](https://www.eldesconcierto.cl/tendencias/2022/05/31/estudio-plantea-potencial-diagnostico-del-alzheimer-a-traves-de-los-ojos.html)
 
-[La Tercera.](https://www.latercera.com/la-tercera-tv/noticia/investigadores-chilenos-presentan-innovador-test-para-detectar-el-alzheimer/NXVA3LHF6JCRVK65V6IUHZDOGM/)
+[Entreprenerd](https://www.entreprenerd.cl/alzheimer-la-prometedora-investigacion-de-chilenos-para-dar-con-un-metodo-de-deteccion-no-invasivo-gracias-a-la-retina/)
 
-[All You Need is Lab - Radio Usach.](https://rusach.janus.cl/?t=1654196717)
+[La Tercera](https://www.latercera.com/la-tercera-tv/noticia/investigadores-chilenos-presentan-innovador-test-para-detectar-el-alzheimer/NXVA3LHF6JCRVK65V6IUHZDOGM/)
 
-[TXS Plus.](https://txsplus.com/2022/06/leonel-medina-academico-de-la-usach-explica-los-avances-en-la-investigacion-para-la-deteccion-del-alzheimer/)
+[All You Need is Lab - Radio Usach](https://rusach.janus.cl/?t=1654196717)
 
-[Estudio publicado en Scientific Reports.](https://neuroeng.diinf.usach.cl/publication/araya-arriagada-2022b/)
+[TXS Plus](https://txsplus.com/2022/06/leonel-medina-academico-de-la-usach-explica-los-avances-en-la-investigacion-para-la-deteccion-del-alzheimer/)
+
+[Study published in Scientific Reports]({{< relref "/publication/araya-arriagada-2022b" >}})

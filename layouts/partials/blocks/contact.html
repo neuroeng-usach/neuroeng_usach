@@ -76,7 +76,7 @@
   {{ end }}
 
   <div class="mb-3">
-    <strong>PI to Contact:</strong>
+    <strong>{{ i18n "contact_pi_label" | default "PI to Contact:" }}</strong>
     <select id="piContactSelect" class="form-select w-100" style="margin-top: 10px; margin-bottom: 20px; max-width: 400px; padding: 0.5rem;" onchange="updateContactInfo()">
       {{ $first_email := "" }}
       {{ $default_email := "" }}
@@ -129,7 +129,7 @@
           emailSpan.innerText = email;
         {{ end }}
       } else {
-        emailSpan.innerText = "Email not available";
+        emailSpan.innerText = "{{ i18n "contact_email_na" | default "Email not available" }}";
       }
     }
     </script>

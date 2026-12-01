@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Memorista
+role: Thesis Student
 
 # Organizations/Affiliations
 organizations: 

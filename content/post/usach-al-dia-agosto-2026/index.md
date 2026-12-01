@@ -1,42 +1,39 @@
 +++
-title = "Laboratorio de Neuroingeniería mostrará sus avances en investigación y tecnología durante el “Año del Cerebro”"
+title = "Neuroengineering Lab Showcases Research and Technology Advances During the \"Year of the Brain\""
 date = 2026-08-20T13:49:00-04:00
 draft = false
 
-# Tags and categories
-tags = ["Ingeniería Biomédica", "Neuroingeniería", "Usach", "Investigación", "Difusión"]
-categories = ["Noticias"]
+tags = ["Biomedical Engineering", "Neuroengineering", "Usach", "Research", "Outreach"]
+categories = ["News"]
 projects = []
 +++
 
-*El siguiente artículo fue escrito por **Macarena Polanco Gálvez** y publicado originalmente en el portal de noticias **Usach al Día**. Puedes visitar la [publicación original aquí](https://usach.cl/news/laboratorio-neuroingenieria-mostrara-sus-avances-investigacion-y-tecnologia-durante-ano-del).*
+*The following article was written by **Macarena Polanco Gálvez** and originally published in Spanish on **Usach al Día**. Read the [original publication here](https://usach.cl/news/laboratorio-neuroingenieria-mostrara-sus-avances-investigacion-y-tecnologia-durante-ano-del).*
 
 ***
 
-Un momento lleno de desafíos enfrenta el laboratorio de Neuroingeniería de la carrera de Ingeniería Biomédica. Al trabajo del Dr. Leonel Medina, se suman los académicos Rodrigo Osorio y Cristian Morales, quienes tienen la firme intención de formar y fortalecer un polo fundamental a nivel nacional: la neuroingeniería.
+The Neuroengineering Lab in the Biomedical Engineering program is experiencing an exciting period of growth and challenge. Alongside Dr. Leonel Medina, faculty members Rodrigo Osorio and Cristian Morales have joined forces to build and strengthen a national hub for neuroengineering.
 
-Para el Dr. Leonel Medina, este buen momento se materializa en las distintas actividades a las que el laboratorio ha sido convocado y en las que se compartirán valiosas experiencias en el rubro de ingeniería y salud y con mucha vinculación con la ciudadanía. Durante agosto y en el marco del año del cerebro, se celebrará el [IV Congreso FALAN de Neurociencia](https://congress2026.neurocienciasfalan.org/), el que desarrollará el primer [Programa Latinoamericano de Formación en Neurociencia](https://neurocienciasfalan.org/1st-falan-latin-american-training-program-in-neuroscience/).
+For Dr. Leonel Medina, this momentum is reflected in the range of scientific and public outreach activities the lab has been invited to join. During August, within the Year of the Brain, Santiago will host the [IV FALAN Neuroscience Congress](https://congress2026.neurocienciasfalan.org/), alongside the first [FALAN Latin American Training Program in Neuroscience](https://neurocienciasfalan.org/1st-falan-latin-american-training-program-in-neuroscience/).
 
-El laboratorio dictará el taller de física de la neuroestimulación eléctrica. “Esta técnica implica aplicar pequeñas corrientes al sistema nervioso para tratar un desorden neuronal. Nuestra propuesta es que los estudiantes trabajen en un software de simulaciones para que predigan cómo responderían las fibras nerviosas de un brazo a la estimulación eléctrica”, dice el académico. El curso dura 3 semanas y la primera será en la Usach.
+The lab will teach a hands-on workshop on the physics of electrical neurostimulation. “This technique involves applying small electrical currents to the nervous system to treat neural disorders. Our goal is for students to work with simulation software to predict how nerve fibers in an arm respond to electrical stimulation,” Medina explains. The training school spans three weeks, with the first hosted at Usach.
 
-La segunda semana del mes, el [laboratorio NeuroEng](https://neuroeng-usach.cl) estuvo en otro taller en Valparaíso; en esa ocasión, trabajando con herramientas computacionales de análisis de señales bioeléctricas.
+During the second week of the month, the [NeuroEng lab](https://neuroingenieria.usach.cl) also led a workshop in Valparaíso focused on computational tools for analyzing bioelectrical signals.
 
-### Congreso Latinoamericano de Neurociencia y Neurofest
+### Latin American Neuroscience Congress and NeuroFest
 
-El Congreso promueve el estudio y la investigación de la neurociencia y fomenta la vinculación y el intercambio entre las entidades asociadas y los organismos nacionales, regionales e internacionales relacionados con la disciplina. En esta ocasión, el Dr. Medina presentará un trabajo referido a su investigación sobre la retina y su relación con el Alzheimer. “Estamos buscando biomarcadores o alguna forma que aporte al diagnóstico de la enfermedad y que sea menos invasiva y más económica. Presentaré distintos resultados de nuestras mediciones y parece ser que hay diferencias en las personas con la enfermedad y el grupo de control”, explica.
+The congress promotes neuroscience research and fosters exchange among national, regional, and international institutions. Dr. Medina will present research on the retina and its link to Alzheimer's disease: “We are looking for biomarkers or diagnostic approaches that are less invasive and more affordable. I will present results from our measurements showing differences between patients and control groups,” he notes.
 
-En cuanto a Neurofest ([https://neurofest.cl/2026](https://neurofest.cl/2026)), feria abierta a público general y que se desarrollará el 4 y 5 de septiembre en la Usach, el grupo de neuroingeniería estará con un stand enfocado en neurotecnologías. “Queremos mostrar cómo la ingeniería puede ayudar a entender mejor el sistema nervioso, desarrollando dispositivos que pueden ayudar a entender varios funcionamientos. Esto lo vamos a hacer con estudiantes de Ingeniería Biomédica que han trabajado en armar las demostraciones y luego se vincularán con esta actividad de divulgación”, sostiene.
+At NeuroFest ([https://neurofest.cl/2026](https://neurofest.cl/2026)), a public science fair held on September 4–5 at Usach, the neuroengineering group will host a neurotechnologies booth. “We want to show how engineering helps us better understand the nervous system by building devices and demonstrations together with Biomedical Engineering students,” he adds.
 
-El Dr. Medina sigue trabajando en su proyecto del Alzheimer y la retina. “El año pasado hicimos mediciones en el Hospital Salvador, utilizando un dispositivo no invasivo. Como se ven diferencias, lo tenemos que reportar; lo que falta es hacer el estudio clínico, comparando con las condiciones clínicas de cada persona y con el biomarcador actual que se usa para identificar el Alzheimer, el cual es muy caro e invasivo para el paciente. Por otro lado, queremos tomar más muestras, por lo que estamos conversando con otros recintos hospitalarios, como el San José. También queremos avanzar con la enfermedad de Parkinson en este mismo aspecto”, enfatiza.
+Dr. Medina continues advancing his Alzheimer's and retina project. “Last year we recorded measurements at Hospital Salvador using a non-invasive device. Now we are moving toward clinical validation against gold-standard biomarkers—which are currently expensive and invasive—and expanding sample collection with partner hospitals such as Hospital San José, while also extending this approach to Parkinson's disease,” he emphasizes.
 
-### Vínculo entre ingeniería y salud
+### Bridging Engineering and Healthcare
 
-Sin duda que la Usach y la Facultad de Ingeniería fueron pioneros en crear un programa de Ingeniería Biomédica. En opinión del Dr. Medina, los profesionales que egresan hoy tienen más conocimiento y, en términos de investigación, la ingeniería tiene mucho que aportar por toda la batería de herramientas numéricas y cuantitativas que puede ofrecer.
+Usach and its Faculty of Engineering pioneered Biomedical Engineering in Chile. According to Dr. Medina, engineering brings an essential toolkit of quantitative and computational methods to healthcare research.
 
-“Me interesa aplicar estas herramientas en el estudio del sistema nervioso. El cerebro es el órgano menos comprendido por la gran cantidad de neuronas y complejidades que tiene. Ofrece muchos desafíos para aprender”, indica.
+“I am interested in applying these tools to study the nervous system. The brain is still one of the least understood organs because of its vast complexity, and it poses exciting challenges,” he says.
 
-Por otro lado, se refiere a su segunda línea de investigación: estudiar las terapias de neuroestimulación eléctrica, desarrollando modelos computacionales para observar cómo mejorar esas corrientes para activar ciertas neuronas y de qué manera.
+His second major research line focuses on electrical neurostimulation therapies, developing computational models to understand how currents can be shaped to selectively activate target neurons.
 
-También destaca que el diseño de dispositivos para trabajar en salud es un desafío presente. Para la pandemia, el desarrollo de tecnología fue requerido urgentemente, otorgándole a la ingeniería la oportunidad de responder rápidamente a esa necesidad. En la carrera de Ingeniería Biomédica están las capacidades para abordarlo.
-
-En este momento, la disciplina Biomédica toma auge. Existe una necesidad de contar con más ingenieros en los hospitales y que cuenten con un perfil más adaptado a las necesidades de salud. El mundo desarrollado hace tiempo avanzó en eso y la tecnología aplicada en salud es cada vez más importante y hay muchas iniciativas de investigación. El laboratorio de neuroingeniería no se queda atrás y progresa en sus objetivos de ser un polo de desarrollo para la ingeniería enfocada en el área de la salud.
+He also highlights medical device design as an ongoing challenge—accelerated since the pandemic—and notes the growing need for engineers in hospitals with profiles tailored to clinical needs, as the Neuroengineering Lab works toward becoming a national pole of research and development in healthcare engineering.

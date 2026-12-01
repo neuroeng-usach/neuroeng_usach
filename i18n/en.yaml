@@ -1,0 +1,22 @@
+- id: pub_filter_search
+  translation: Search...
+- id: pub_filter_type
+  translation: Type
+- id: pub_filter_year
+  translation: Year
+- id: pub_filter_all_pis
+  translation: All PIs
+- id: contact_pi_label
+  translation: 'PI to Contact:'
+- id: contact_email_na
+  translation: Email not available
+- id: group_principal_investigators
+  translation: Principal Investigators
+- id: group_research_assistants
+  translation: Research Assistants
+- id: group_grad_students
+  translation: Grad Students
+- id: group_administration
+  translation: Administration
+- id: group_visitors
+  translation: Visitors
