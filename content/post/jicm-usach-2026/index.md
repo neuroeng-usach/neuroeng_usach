@@ -7,6 +7,11 @@ draft = false
 tags = ["Ingeniería Biomédica", "Neuroingeniería", "Usach", "Eventos", "Interdisciplinario", "Salud"]
 categories = ["Noticias", "Eventos"]
 projects = []
+
+[image]
+  caption = "Primera Jornada de Ingeniería y Ciencias Médicas (JICM) · USACH"
+  focal_point = "Center"
+  preview_only = false
 +++
 
 Nos complace anunciar que el próximo **martes 15 de diciembre** se realizará la **Primera Jornada de Ingeniería y Ciencias Médicas (JICM)** en la Universidad de Santiago de Chile (USACH), un evento interdisciplinario que busca vincular la ingeniería con el sistema de salud a través del diálogo, la innovación y el trabajo colaborativo.
