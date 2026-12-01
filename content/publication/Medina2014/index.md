@@ -10,6 +10,7 @@ selected : true
 publication : "*Journal of neural engineering*"
 tags : ["Dispersion","Transcutaneous electrical stimulation", "Transdermal amplitude modulated signal", "Kilohertz", "Computational modeling"]
 url_pdf : "http://stacks.iop.org/1741-2552/11/i:6/a:066012 http://apps.isiknowledge.com/full_record.do?product:UA&search_mode:GeneralSearch&qid:1&SID:4CmPPJoruENNP12Nj1H&page:1&doc:1"
+url_code : "https://github.com/leonelmd/three_layers_model"
 doi : "10.1088/1741-2560/11/6/066012"
 ---
 

@@ -22,6 +22,9 @@ main:
   - name: Projects
     url: project
     weight: 60
+  - name: Resources
+    url: resources
+    weight: 65
   - name: Contact
     url: contact
     weight: 70
