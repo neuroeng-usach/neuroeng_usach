@@ -29,8 +29,8 @@ El resumen completo está en la [página de la presentación]({{< relref "/event
 
 La conferencia también fue una oportunidad para conversar con investigadores e investigadoras de distintos países, y para conocer a jóvenes talentos chilenos como Javier Sáez y Gerson Marihuan Goncalves.
 
-![Leonel Medina junto a un asistente a la conferencia, en Porto](bsn_porto_encuentro.jpg)
-*Leonel Medina junto a un asistente a IEEE BSN 2026.*
+![Leonel Medina junto a Javier Sáez en la conferencia, en Porto](bsn_porto_encuentro.jpg)
+*Leonel Medina junto a Javier Sáez en IEEE BSN 2026.*
 
 ![Vista de Porto y el puente Luís I sobre el río Duero](porto.jpg)
 *Porto, sede de la conferencia.*

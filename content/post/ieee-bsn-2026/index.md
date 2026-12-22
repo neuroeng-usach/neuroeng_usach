@@ -29,8 +29,8 @@ The full abstract is on the [presentation page]({{< relref "/event/bsn2026" >}})
 
 The conference was also a chance to talk with researchers from different countries, and to meet talented young Chilean researchers such as Javier Sáez and Gerson Marihuan Goncalves.
 
-![Leonel Medina with a conference attendee in Porto](bsn_porto_encuentro.jpg)
-*Leonel Medina with an attendee of IEEE BSN 2026.*
+![Leonel Medina with Javier Sáez at the conference in Porto](bsn_porto_encuentro.jpg)
+*Leonel Medina with Javier Sáez at IEEE BSN 2026.*
 
 ![View of Porto and the Luís I Bridge over the Douro river](porto.jpg)
 *Porto, the conference's host city.*
